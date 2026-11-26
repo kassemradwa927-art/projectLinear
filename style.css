@@ -1,0 +1,241 @@
+/* General Page Style */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f3f6fb;
+    color: #243247;
+    margin: 0;
+    padding: 0;
+    line-height: 1.6;
+}
+
+/* Header */
+header {
+    background-color: #243b64;
+    color: white;
+    text-align: center;
+    padding: 30px 20px;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 32px;
+}
+
+header p {
+    margin-top: 10px;
+    font-size: 17px;
+}
+
+/* Main Content */
+main {
+    width: 90%;
+    max-width: 1000px;
+    margin: 30px auto;
+}
+
+/* Sections */
+section {
+    background-color: white;
+    margin-bottom: 25px;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.08);
+}
+
+section h2 {
+    color: #243b64;
+    margin-top: 0;
+    font-size: 22px;
+}
+
+section p {
+    color: #65738a;
+}
+
+/* Labels and Inputs */
+label {
+    display: inline-block;
+    margin: 8px 0;
+    font-weight: bold;
+}
+
+input[type="number"] {
+    width: 150px;
+    padding: 10px;
+    margin: 5px;
+    border: 1px solid #cbd5e1;
+    border-radius: 6px;
+    font-size: 15px;
+}
+
+input:focus,
+select:focus {
+    outline: 2px solid #8bb8ff;
+    border-color: #4776c5;
+}
+
+select {
+    padding: 10px;
+    border: 1px solid #cbd5e1;
+    border-radius: 6px;
+    background-color: white;
+    font-size: 15px;
+}
+
+/* Buttons */
+button {
+    background-color: #31558c;
+    color: white;
+    border: none;
+    border-radius: 7px;
+    padding: 11px 18px;
+    margin: 6px 4px;
+    font-size: 15px;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+button:hover {
+    background-color: #1d365e;
+}
+
+button:focus-visible {
+    outline: 3px solid #8bb8ff;
+    outline-offset: 2px;
+}
+
+/* Matrix Input Area */
+#matrix {
+    margin: 25px 0;
+    padding: 20px;
+    background-color: #f8faff;
+    border: 1px solid #dce5f2;
+    border-radius: 10px;
+    overflow-x: auto;
+}
+
+.matrix-row {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: nowrap;
+}
+
+#matrix input[type="number"] {
+    width: 75px;
+    min-width: 55px;
+    padding: 10px 5px;
+    margin: 5px;
+    text-align: center;
+}
+
+/* Messages */
+#inputMessage,
+#pdfMessage {
+    font-weight: bold;
+    color: #31558c;
+}
+
+#inputMessage.error,
+#pdfMessage.error {
+    color: #c62828;
+}
+
+#inputMessage.success {
+    color: #287744;
+}
+
+/* Solution Matrix */
+#solutionMatrix {
+    margin: 25px 0;
+    padding: 20px;
+    background-color: #f8faff;
+    border-radius: 10px;
+    overflow-x: auto;
+    text-align: center;
+}
+
+.solution-table {
+    border-collapse: collapse;
+    margin: 0 auto;
+}
+
+.solution-table td {
+    border: 1px solid #cbd5e1;
+    padding: 12px 18px;
+    min-width: 65px;
+    text-align: center;
+    font-size: 17px;
+}
+
+.pivot {
+    background-color: #ffe49a;
+    font-weight: bold;
+}
+
+.highlight-row {
+    background-color: #e3edff;
+}
+
+/* Step Controls */
+#stepControls {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 20px;
+}
+
+#stepCounter {
+    font-weight: bold;
+    color: #243b64;
+    padding: 8px 12px;
+}
+
+/* Footer */
+footer {
+    background-color: #243b64;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    margin-top: 40px;
+}
+
+footer p {
+    margin: 0;
+}
+
+/* Responsive Design */
+@media (max-width: 600px) {
+    header h1 {
+        font-size: 25px;
+    }
+
+    main {
+        width: 94%;
+    }
+
+    section {
+        padding: 18px;
+    }
+
+    input[type="number"] {
+        max-width: 100%;
+    }
+
+    #matrix input[type="number"] {
+        width: 55px;
+        min-width: 45px;
+        margin: 3px;
+    }
+
+    .solution-table td {
+        padding: 8px;
+        min-width: 45px;
+    }
+}

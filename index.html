@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Gaussian Elimination Visualizer</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header>
+        <h1>Gaussian Elimination Visualizer</h1>
+        <p>Visualize Gaussian Elimination step by step.</p>
+    </header>
+
+    <main>
+
+        <!-- Step 1: Matrix Dimensions -->
+        <section id="dimensionsSection">
+
+            <h2>Step 1: Matrix Dimensions</h2>
+            <p>Enter the dimensions of your matrix.</p>
+
+            <div>
+                <label for="rows">Number of rows (n):</label>
+                <input type="number" id="rows"
+                       min="1" max="20" step="1"
+                       placeholder="Enter n">
+            </div>
+
+            <div>
+                <label for="columns">Number of columns (m):</label>
+                <input type="number" id="columns"
+                       min="1" max="20" step="1"
+                       placeholder="Enter m">
+            </div>
+
+            <button id="createButton" type="button">
+                Create Matrix
+            </button>
+
+        </section>
+
+        <!-- Step 2: Matrix Input -->
+        <section id="matrixSection">
+
+            <h2>Step 2: Enter Matrix Values</h2>
+            <p>Enter each matrix value in its corresponding box.</p>
+
+            <div id="matrix"></div>
+
+            <p id="inputMessage" role="status" aria-live="polite"></p>
+
+            <div id="inputControls">
+                <button id="editButton" type="button">
+                    Edit Values
+                </button>
+
+                <button id="solveButton" type="button">
+                    Solve Matrix
+                </button>
+            </div>
+
+        </section>
+
+        <!-- Step 3: Solution Method -->
+        <section id="solutionSection">
+
+            <h2>Step 3: Choose Solution Method</h2>
+
+            <label for="method">Matrix form:</label>
+
+            <select id="method">
+                <option value="REF">Row Echelon Form (REF)</option>
+                <option value="RREF">Reduced Row Echelon Form (RREF)</option>
+            </select>
+
+        </section>
+
+        <!-- Step 4: Solution Steps -->
+        <section id="stepsSection">
+
+            <h2>Step 4: Gaussian Elimination Steps</h2>
+
+            <p id="stepDescription">
+                The solution steps will appear here.
+            </p>
+
+            <div id="solutionMatrix"></div>
+
+            <div id="stepControls">
+                <button id="previousButton" type="button">
+                    Previous Step
+                </button>
+
+                <span id="stepCounter">Step 0</span>
+
+                <button id="nextButton" type="button">
+                    Next Step
+                </button>
+            </div>
+
+            <button id="showSolutionButton" type="button">
+                Show Final Solution
+            </button>
+
+            <button id="resetButton" type="button">
+                Reset Project
+            </button>
+
+        </section>
+
+        <!-- Optional PDF Upload -->
+        <section id="pdfSection">
+
+            <h2>Optional: Upload a PDF</h2>
+
+            <p>Select a PDF file containing your matrix.</p>
+
+            <input type="file" id="pdfInput"
+                   accept=".pdf,application/pdf">
+
+            <p id="pdfMessage" role="status"></p>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <p>Gaussian Elimination Visualizer</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
